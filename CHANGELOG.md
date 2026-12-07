@@ -10,6 +10,13 @@ releases may include breaking changes.
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-07
+
+### Added
+
+- ✨ Add LLVM 23.1.7 SDKs for all supported targets and both assertion modes
+  ([#329]) ([**@burgholzer**])
+
 ## [1.6.0] - 2026-11-25
 
 ### Added
@@ -186,7 +193,8 @@ _This is the initial release of the `setup-mlir` project._
 
 <!-- Version links -->
 
-[unreleased]: https://github.com/munich-quantum-software/setup-mlir/compare/v1.6.0...HEAD
+[unreleased]: https://github.com/munich-quantum-software/setup-mlir/compare/v1.6.1...HEAD
+[1.6.1]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.6.1
 [1.6.0]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.6.0
 [1.5.0]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.5.0
 [1.4.2]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.4.2
@@ -202,6 +210,7 @@ _This is the initial release of the `setup-mlir` project._
 
 <!-- PR links -->
 
+[#329]: https://github.com/munich-quantum-software/setup-mlir/pull/329
 [#315]: https://github.com/munich-quantum-software/setup-mlir/pull/315
 [#310]: https://github.com/munich-quantum-software/setup-mlir/pull/310
 [#296]: https://github.com/munich-quantum-software/setup-mlir/pull/296

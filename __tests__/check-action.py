@@ -34,7 +34,7 @@ for directory, assertions in installed:
     assert f"set(LLVM_ENABLE_ASSERTIONS {assertions})" in config
     assert (directory / "lib/cmake/mlir/MLIRConfig.cmake").is_file()
     version = subprocess.check_output([directory / "bin" / executable, "--version"], text=True)
-    assert "LLVM version 23.1.6" in version
+    assert "LLVM version 23.1.7" in version
     if sys.platform == "linux":
         assert (directory / "lib/LLVMgold.so").is_file()
         mold_version = subprocess.check_output(
