@@ -16,7 +16,28 @@ permissions:
   contents: read
 
 jobs:
+  change-detection:
+    name: Select SDK tests
+    runs-on: ubuntu-slim
+    permissions:
+      pull-requests: read
+    outputs:
+      test-sdk: ${{ steps.paths.outputs.sdk || 'true' }}
+    steps:
+      - uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
+        id: paths
+        # Run the matrix when GitHub's changed-file list could be incomplete.
+        if: github.event_name == 'pull_request' && github.event.pull_request.changed_files > 0 && github.event.pull_request.changed_files < 3000
+        with:
+          predicate-quantifier: some-with-excludes
+          filters: |
+            sdk:
+              - '**'
+              - '!{AGENTS.md,CHANGELOG.md,README.md,.pre-commit-config.yaml,.rumdl.toml}'
+
   test-installer-scripts:
+    needs: change-detection
+    if: needs.change-detection.outputs.test-sdk == 'true'
     name: Installer ${{ matrix.version }} (assertions=${{ matrix.assertions }}) on ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
@@ -123,6 +144,8 @@ jobs:
           use_oidc: true
 
   integration-tests:
+    needs: change-detection
+    if: needs.change-detection.outputs.test-sdk == 'true'
     name: Bundled action on ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
@@ -170,6 +193,7 @@ jobs:
     name: 🚦 Check
     if: always()
     needs:
+      - change-detection
       - test-installer-scripts
       - unit-tests
       - integration-tests
@@ -178,4 +202,5 @@ jobs:
       - name: Decide whether the needed jobs succeeded or failed
         uses: re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35 # v1.3.0
         with:
+          allowed-skips: ${{ needs.change-detection.outputs.test-sdk == 'false' && 'test-installer-scripts,integration-tests' || '' }}
           jobs: ${{ toJSON(needs) }}
