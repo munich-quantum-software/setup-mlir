@@ -208,7 +208,7 @@ _This is the initial release of the `setup-mlir` project._
 [1.0.1]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.0.1
 [1.0.0]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.0.0
 
-<!-- PR links -->
+<!-- PR links (sorted by PR number in descending order) -->
 
 [#329]: https://github.com/munich-quantum-software/setup-mlir/pull/329
 [#315]: https://github.com/munich-quantum-software/setup-mlir/pull/315
