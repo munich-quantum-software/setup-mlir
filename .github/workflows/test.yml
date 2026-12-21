@@ -18,27 +18,16 @@ permissions:
 jobs:
   change-detection:
     name: 🔍 Change
-    runs-on: ubuntu-slim
-    timeout-minutes: 1
+    uses: munich-quantum-toolkit/workflows/.github/workflows/reusable-change-detection.yml@2e4d97630cc3499f7532fba756e8f13b6d2dae6d # v3.1.0
+    with:
+      additional-filters: >-
+        {"sdk-tests": ["**", "!{AGENTS.md,CHANGELOG.md,README.md,.pre-commit-config.yaml,.rumdl.toml}"]}
     permissions:
-      pull-requests: read # List changed files, including both paths of a rename
-    outputs:
-      run-sdk-tests: ${{ steps.paths.outputs.sdk-tests || true }}
-    steps:
-      - uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
-        id: paths
-        # Run the matrix when GitHub's changed-file list could be incomplete.
-        if: github.event_name == 'pull_request' && github.event.pull_request.changed_files > 0 && github.event.pull_request.changed_files < 3000
-        with:
-          predicate-quantifier: some-with-excludes
-          filters: |
-            sdk-tests:
-              - '**'
-              - '!{AGENTS.md,CHANGELOG.md,README.md,.pre-commit-config.yaml,.rumdl.toml}'
+      pull-requests: read # Needed to list changed files
 
   test-installer-scripts:
     needs: change-detection
-    if: fromJSON(needs.change-detection.outputs.run-sdk-tests)
+    if: contains(fromJSON(needs.change-detection.outputs.matched-additional-filters), 'sdk-tests')
     name: Installer ${{ matrix.version }} (assertions=${{ matrix.assertions }}) on ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
@@ -146,7 +135,7 @@ jobs:
 
   integration-tests:
     needs: change-detection
-    if: fromJSON(needs.change-detection.outputs.run-sdk-tests)
+    if: contains(fromJSON(needs.change-detection.outputs.matched-additional-filters), 'sdk-tests')
     name: Bundled action on ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
@@ -203,5 +192,8 @@ jobs:
       - name: Decide whether the needed jobs succeeded or failed
         uses: re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35 # v1.3.0
         with:
-          allowed-skips: ${{ needs.change-detection.outputs.run-sdk-tests == 'false' && 'test-installer-scripts, integration-tests' || '' }}
+          allowed-skips: >-
+            ${{ needs.change-detection.result == 'success' &&
+                !contains(fromJSON(needs.change-detection.outputs.matched-additional-filters), 'sdk-tests') &&
+                'test-installer-scripts, integration-tests' || '' }}
           jobs: ${{ toJSON(needs) }}

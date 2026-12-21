@@ -20,15 +20,12 @@ jobs:
     permissions:
       contents: read
     runs-on: ubuntu-slim
-    outputs:
-      version: ${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
       - name: Check branch and project version
-        id: version
         env:
           RELEASE_VERSION: ${{ inputs.version }}
         run: |
@@ -41,7 +38,6 @@ jobs:
             echo "Requested version $RELEASE_VERSION does not match project version $version." >&2
             exit 1
           fi
-          echo "version=$version" >> "$GITHUB_OUTPUT"
 
       - name: Check installer scripts
         run: |
@@ -66,14 +62,14 @@ jobs:
 
   publish-github:
     name: 🚀 Publish to GitHub
-    needs: [check-release, approve-release]
+    needs: approve-release
     permissions:
       contents: write # Needed to create the GitHub release and tag
-    uses: munich-quantum-toolkit/workflows/.github/workflows/reusable-github-release.yml@8ac4d2306f517137f5bd689472d47aa6326fcd04 # Configurable GitHub release assets
+    uses: munich-quantum-toolkit/workflows/.github/workflows/reusable-github-release.yml@2e4d97630cc3499f7532fba756e8f13b6d2dae6d # v3.1.0
     secrets:
       APP_ID: ${{ secrets.APP_ID }}
       APP_PRIVATE_KEY: ${{ secrets.APP_PRIVATE_KEY }}
     with:
-      version: ${{ needs.check-release.outputs.version }}
+      version: ${{ inputs.version }}
       asset-artifact-pattern: release-installers
-      release-name: Setup MLIR ${{ needs.check-release.outputs.version }} Release
+      release-name: Setup MLIR ${{ inputs.version }} Release
