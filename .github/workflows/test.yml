@@ -23,7 +23,7 @@ jobs:
       additional-filters: >-
         {"sdk-tests": ["**", "!{AGENTS.md,CHANGELOG.md,README.md,.pre-commit-config.yaml,.rumdl.toml}"]}
     permissions:
-      pull-requests: read # Needed to list changed files
+      pull-requests: read
 
   test-installer-scripts:
     needs: change-detection
@@ -193,7 +193,8 @@ jobs:
         uses: re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35 # v1.3.0
         with:
           allowed-skips: >-
-            ${{ needs.change-detection.result == 'success' &&
-                !contains(fromJSON(needs.change-detection.outputs.matched-additional-filters), 'sdk-tests') &&
-                'test-installer-scripts, integration-tests' || '' }}
+            ${{
+              needs.change-detection.outputs.matched-additional-filters == '[]'
+              && 'test-installer-scripts, integration-tests' || ''
+            }}
           jobs: ${{ toJSON(needs) }}
