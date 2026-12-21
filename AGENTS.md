@@ -14,7 +14,7 @@ by
   The updater generates it and the marked version list in `README.md`.
 - `dist/` contains the checked-in action and updater bundles, including the
   bundled manifest. `__tests__/` contains Jest tests; `.github/workflows/` runs
-  integration tests, checks the bundles, updates known versions, and drafts
+  integration tests, checks the bundles, updates known versions, and publishes
   releases.
 
 ## Working principles
@@ -70,15 +70,15 @@ by
   or invent asset URLs. Update current examples and the installer test matrix
   when they should use the new SDK; preserve historical release notes.
 - Prepare an action release in a dedicated PR based on current `main`. Review
-  merged user-facing changes and the Release Drafter draft. Add a dated
-  `CHANGELOG.md` section under `Unreleased`, with one entry per independent
-  change, relevant PR links, and contributor credits. Update the comparison and
-  release links. Align `package.json`, `package-lock.json`, and the README
-  action ref with the intended action version.
+  merged user-facing changes. Add a dated `CHANGELOG.md` section under
+  `Unreleased`, with one entry per independent change, relevant PR links, and
+  contributor credits. Update the comparison and release links. Align
+  `package.json`, `package-lock.json`, and the README action ref with the
+  intended action version.
 - Run tests, pre-commit checks, and the bundle comparison on the final PR head.
-  After merge, create and verify a signed annotated `vX.Y.Z` tag at the release
-  commit before publishing. Confirm the draft notes and attached Bash and
-  PowerShell installers, then verify the published release and its assets.
+  After merge, run `Release 🚀` from `main` with the version in `X.Y.Z` form.
+  The workflow attaches both installers and creates the tag at publication.
+  Verify the published release and its assets.
 
 ## Git and pull requests
 

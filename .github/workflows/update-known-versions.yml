@@ -6,8 +6,8 @@ on:
     - cron: "0 4 * * *"
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.head_ref || github.run_id }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 
 permissions: {}
 
@@ -15,12 +15,12 @@ jobs:
   build:
     runs-on: ubuntu-slim
     permissions:
-      contents: write
-      pull-requests: write
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          persist-credentials: true
+          ref: main
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26
@@ -37,14 +37,12 @@ jobs:
           permission-contents: write # Needed to push the update branch
           permission-pull-requests: write # Needed to open the update pull request
       - name: Create pull request
-        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        uses: munich-quantum-toolkit/workflows/.github/actions/create-pull-request@2e4d97630cc3499f7532fba756e8f13b6d2dae6d # v3.1.0
         with:
           token: ${{ steps.create-token.outputs.token }}
           commit-message: 👷 Update known versions
           title: 👷 Update known versions for ${{ steps.update-known-versions.outputs.latest-tag }}
           body: This PR updates the known versions to include `${{ steps.update-known-versions.outputs.latest-tag }}`.
-          base: main
-          labels: "documentation"
+          base-branch: main
           branch: update-known-versions
-          delete-branch: true
-          sign-commits: true
+          label: documentation

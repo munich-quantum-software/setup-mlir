@@ -1,0 +1,75 @@
+name: Release 🚀
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Release version (X.Y.Z)
+        required: true
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: release
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  check-release:
+    name: 🔍 Check release
+    permissions:
+      contents: read
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check branch and project version
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: |
+          version=$(jq -er '.version' package.json)
+          if [[ ! "$version" =~ ^[0-9]+[.][0-9]+[.][0-9]+$ || "$GITHUB_REF" != "refs/heads/main" ]]; then
+            echo "Release requires a stable X.Y.Z version on main." >&2
+            exit 1
+          fi
+          if [[ "$RELEASE_VERSION" != "$version" ]]; then
+            echo "Requested version $RELEASE_VERSION does not match project version $version." >&2
+            exit 1
+          fi
+
+      - name: Check installer scripts
+        run: |
+          test -f installation/setup-mlir.sh
+          test -f installation/setup-mlir.ps1
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-installers
+          path: |
+            installation/setup-mlir.sh
+            installation/setup-mlir.ps1
+          if-no-files-found: error
+
+  approve-release:
+    name: 🔐 Approve release
+    needs: check-release
+    runs-on: ubuntu-slim
+    environment: release
+    steps:
+      - run: echo "Release approved."
+
+  publish-github:
+    name: 🚀 Publish to GitHub
+    needs: approve-release
+    permissions:
+      contents: write # Needed to create the GitHub release and tag
+    uses: munich-quantum-toolkit/workflows/.github/workflows/reusable-github-release.yml@2e4d97630cc3499f7532fba756e8f13b6d2dae6d # v3.1.0
+    secrets:
+      APP_ID: ${{ secrets.APP_ID }}
+      APP_PRIVATE_KEY: ${{ secrets.APP_PRIVATE_KEY }}
+    with:
+      version: ${{ inputs.version }}
+      asset-artifact-pattern: release-installers
+      release-name: Setup MLIR ${{ inputs.version }} Release
