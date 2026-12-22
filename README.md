@@ -36,6 +36,7 @@ List of available LLVM versions:
 - `23.1.4`
 - `23.1.6`
 - `23.1.7`
+- `23.1.8`
 
 List of available LLVM commit hashes:
 

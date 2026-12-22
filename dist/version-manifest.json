@@ -1,6 +1,76 @@
 [
   {
     "architecture": "aarch64",
+    "asset_name": "llvm-mlir_llvmorg-23.1.8_aarch64-unknown-linux-gnu.tar.zst",
+    "debug": false,
+    "download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_aarch64-unknown-linux-gnu.tar.zst",
+    "noassert_asset_name": "llvm-mlir_llvmorg-23.1.8_aarch64-unknown-linux-gnu_noassert.tar.zst",
+    "noassert_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_aarch64-unknown-linux-gnu_noassert.tar.zst",
+    "platform": "linux",
+    "release_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/tag/2026.12.21",
+    "tag": "2026.12.21",
+    "version": "23.1.8",
+    "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+  },
+  {
+    "architecture": "x86",
+    "asset_name": "llvm-mlir_llvmorg-23.1.8_x86_64-unknown-linux-gnu.tar.zst",
+    "debug": false,
+    "download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_x86_64-unknown-linux-gnu.tar.zst",
+    "noassert_asset_name": "llvm-mlir_llvmorg-23.1.8_x86_64-unknown-linux-gnu_noassert.tar.zst",
+    "noassert_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_x86_64-unknown-linux-gnu_noassert.tar.zst",
+    "platform": "linux",
+    "release_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/tag/2026.12.21",
+    "tag": "2026.12.21",
+    "version": "23.1.8",
+    "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+  },
+  {
+    "architecture": "aarch64",
+    "asset_name": "llvm-mlir_llvmorg-23.1.8_arm64-apple-darwin.tar.zst",
+    "debug": false,
+    "download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_arm64-apple-darwin.tar.zst",
+    "noassert_asset_name": "llvm-mlir_llvmorg-23.1.8_arm64-apple-darwin_noassert.tar.zst",
+    "noassert_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_arm64-apple-darwin_noassert.tar.zst",
+    "platform": "macos",
+    "release_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/tag/2026.12.21",
+    "tag": "2026.12.21",
+    "version": "23.1.8",
+    "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+  },
+  {
+    "architecture": "aarch64",
+    "asset_name": "llvm-mlir_llvmorg-23.1.8_aarch64-pc-windows-msvc.tar.zst",
+    "debug": false,
+    "download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_aarch64-pc-windows-msvc.tar.zst",
+    "noassert_asset_name": "llvm-mlir_llvmorg-23.1.8_aarch64-pc-windows-msvc_noassert.tar.zst",
+    "noassert_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_aarch64-pc-windows-msvc_noassert.tar.zst",
+    "platform": "windows",
+    "release_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/tag/2026.12.21",
+    "tag": "2026.12.21",
+    "version": "23.1.8",
+    "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+  },
+  {
+    "architecture": "x86",
+    "asset_name": "llvm-mlir_llvmorg-23.1.8_x86_64-pc-windows-msvc.tar.zst",
+    "debug": false,
+    "download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_x86_64-pc-windows-msvc.tar.zst",
+    "noassert_asset_name": "llvm-mlir_llvmorg-23.1.8_x86_64-pc-windows-msvc_noassert.tar.zst",
+    "noassert_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/llvm-mlir_llvmorg-23.1.8_x86_64-pc-windows-msvc_noassert.tar.zst",
+    "platform": "windows",
+    "release_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/tag/2026.12.21",
+    "tag": "2026.12.21",
+    "version": "23.1.8",
+    "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+  },
+  {
+    "architecture": "aarch64",
     "asset_name": "llvm-mlir_llvmorg-23.1.7_aarch64-unknown-linux-gnu.tar.zst",
     "debug": false,
     "download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/llvm-mlir_llvmorg-23.1.7_aarch64-unknown-linux-gnu.tar.zst",
@@ -11,7 +81,7 @@
     "tag": "2026.12.07",
     "version": "23.1.7",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -25,7 +95,7 @@
     "tag": "2026.12.07",
     "version": "23.1.7",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -39,7 +109,7 @@
     "tag": "2026.12.07",
     "version": "23.1.7",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -53,7 +123,7 @@
     "tag": "2026.12.07",
     "version": "23.1.7",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -67,7 +137,7 @@
     "tag": "2026.12.07",
     "version": "23.1.7",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -81,7 +151,7 @@
     "tag": "2026.11.25",
     "version": "23.1.6",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -95,7 +165,7 @@
     "tag": "2026.11.25",
     "version": "23.1.6",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -109,7 +179,7 @@
     "tag": "2026.11.25",
     "version": "23.1.6",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -123,7 +193,7 @@
     "tag": "2026.11.25",
     "version": "23.1.6",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -137,7 +207,7 @@
     "tag": "2026.11.25",
     "version": "23.1.6",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -151,7 +221,7 @@
     "tag": "2026.10.28",
     "version": "23.1.4",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -165,7 +235,7 @@
     "tag": "2026.10.28",
     "version": "23.1.4",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -179,7 +249,7 @@
     "tag": "2026.10.28",
     "version": "23.1.4",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -193,7 +263,7 @@
     "tag": "2026.10.28",
     "version": "23.1.4",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -207,7 +277,7 @@
     "tag": "2026.10.28",
     "version": "23.1.4",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -221,7 +291,7 @@
     "tag": "2026.10.27",
     "version": "23.1.3",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -235,7 +305,7 @@
     "tag": "2026.10.27",
     "version": "23.1.3",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -249,7 +319,7 @@
     "tag": "2026.10.27",
     "version": "23.1.3",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -263,7 +333,7 @@
     "tag": "2026.10.27",
     "version": "23.1.3",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -277,7 +347,7 @@
     "tag": "2026.10.27",
     "version": "23.1.3",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -291,7 +361,7 @@
     "tag": "2026.10.06",
     "version": "23.1.2",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -305,7 +375,7 @@
     "tag": "2026.10.06",
     "version": "23.1.2",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -319,7 +389,7 @@
     "tag": "2026.10.06",
     "version": "23.1.2",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -333,7 +403,7 @@
     "tag": "2026.10.06",
     "version": "23.1.2",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -347,7 +417,7 @@
     "tag": "2026.10.06",
     "version": "23.1.2",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -359,7 +429,7 @@
     "tag": "2026.09.11",
     "version": "23.1.1",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -371,7 +441,7 @@
     "tag": "2026.09.11",
     "version": "23.1.1",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -383,7 +453,7 @@
     "tag": "2026.09.11",
     "version": "23.1.1",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -395,7 +465,7 @@
     "tag": "2026.09.11",
     "version": "23.1.1",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -407,7 +477,7 @@
     "tag": "2026.09.11",
     "version": "23.1.1",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -419,7 +489,7 @@
     "tag": "2026.08.31",
     "version": "23.1.0",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -431,7 +501,7 @@
     "tag": "2026.08.31",
     "version": "23.1.0",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -443,7 +513,7 @@
     "tag": "2026.08.31",
     "version": "23.1.0",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -455,7 +525,7 @@
     "tag": "2026.08.31",
     "version": "23.1.0",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -467,7 +537,7 @@
     "tag": "2026.08.31",
     "version": "23.1.0",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -479,7 +549,7 @@
     "tag": "2026.08.11",
     "version": "22.1.8",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -491,7 +561,7 @@
     "tag": "2026.08.11",
     "version": "22.1.8",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -503,7 +573,7 @@
     "tag": "2026.08.11",
     "version": "22.1.8",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -515,7 +585,7 @@
     "tag": "2026.08.11",
     "version": "22.1.8",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -527,7 +597,7 @@
     "tag": "2026.08.11",
     "version": "22.1.8",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -539,7 +609,7 @@
     "tag": "2026.06.12",
     "version": "22.1.7",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -551,7 +621,7 @@
     "tag": "2026.06.12",
     "version": "22.1.7",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -563,7 +633,7 @@
     "tag": "2026.06.12",
     "version": "22.1.7",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -575,7 +645,7 @@
     "tag": "2026.06.12",
     "version": "22.1.7",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -587,7 +657,7 @@
     "tag": "2026.06.12",
     "version": "22.1.7",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -599,7 +669,7 @@
     "tag": "2026.06.09",
     "version": "22.1.6",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -611,7 +681,7 @@
     "tag": "2026.06.09",
     "version": "22.1.6",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -623,7 +693,7 @@
     "tag": "2026.06.09",
     "version": "22.1.6",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -635,7 +705,7 @@
     "tag": "2026.06.09",
     "version": "22.1.6",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -647,7 +717,7 @@
     "tag": "2026.06.09",
     "version": "22.1.6",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -659,7 +729,7 @@
     "tag": "2026.05.18",
     "version": "22.1.5",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -671,7 +741,7 @@
     "tag": "2026.05.18",
     "version": "22.1.5",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -683,7 +753,7 @@
     "tag": "2026.05.18",
     "version": "22.1.5",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -695,7 +765,7 @@
     "tag": "2026.05.18",
     "version": "22.1.5",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -707,7 +777,7 @@
     "tag": "2026.05.18",
     "version": "22.1.5",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -719,7 +789,7 @@
     "tag": "2026.05.16",
     "version": "22.1.4",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -731,7 +801,7 @@
     "tag": "2026.05.16",
     "version": "22.1.4",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -743,7 +813,7 @@
     "tag": "2026.05.16",
     "version": "22.1.4",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -755,7 +825,7 @@
     "tag": "2026.05.16",
     "version": "22.1.4",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -767,7 +837,7 @@
     "tag": "2026.05.16",
     "version": "22.1.4",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -779,7 +849,7 @@
     "tag": "2026.05.13",
     "version": "8f264586d7521b0e305ca7bb78825aa3382ffef7",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -791,7 +861,7 @@
     "tag": "2026.05.13",
     "version": "8f264586d7521b0e305ca7bb78825aa3382ffef7",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -803,7 +873,7 @@
     "tag": "2026.05.13",
     "version": "8f264586d7521b0e305ca7bb78825aa3382ffef7",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -815,7 +885,7 @@
     "tag": "2026.05.13",
     "version": "8f264586d7521b0e305ca7bb78825aa3382ffef7",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -827,7 +897,7 @@
     "tag": "2026.05.13",
     "version": "8f264586d7521b0e305ca7bb78825aa3382ffef7",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -839,7 +909,7 @@
     "tag": "2026.04.14",
     "version": "22.1.3",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -851,7 +921,7 @@
     "tag": "2026.04.14",
     "version": "22.1.3",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -863,7 +933,7 @@
     "tag": "2026.04.14",
     "version": "22.1.3",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -875,7 +945,7 @@
     "tag": "2026.04.14",
     "version": "22.1.3",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -887,7 +957,7 @@
     "tag": "2026.04.14",
     "version": "22.1.3",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -899,7 +969,7 @@
     "tag": "2026.03.29",
     "version": "22.1.2",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -911,7 +981,7 @@
     "tag": "2026.03.29",
     "version": "22.1.2",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -923,7 +993,7 @@
     "tag": "2026.03.29",
     "version": "22.1.2",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -935,7 +1005,7 @@
     "tag": "2026.03.29",
     "version": "22.1.2",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -947,7 +1017,7 @@
     "tag": "2026.03.29",
     "version": "22.1.2",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -959,7 +1029,7 @@
     "tag": "2026.03.18",
     "version": "22.1.1",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -971,7 +1041,7 @@
     "tag": "2026.03.18",
     "version": "22.1.1",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -983,7 +1053,7 @@
     "tag": "2026.03.18",
     "version": "22.1.1",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -995,7 +1065,7 @@
     "tag": "2026.03.18",
     "version": "22.1.1",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1007,7 +1077,7 @@
     "tag": "2026.03.18",
     "version": "22.1.1",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1019,7 +1089,7 @@
     "tag": "2026.03.09",
     "version": "22.1.0",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1031,7 +1101,7 @@
     "tag": "2026.03.09",
     "version": "22.1.0",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1043,7 +1113,7 @@
     "tag": "2026.03.09",
     "version": "22.1.0",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1055,7 +1125,7 @@
     "tag": "2026.03.09",
     "version": "22.1.0",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1067,7 +1137,7 @@
     "tag": "2026.03.09",
     "version": "22.1.0",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1079,7 +1149,7 @@
     "tag": "2026.01.13",
     "version": "113f01aa82d055410f22a9d03b3468fa68600589",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1091,7 +1161,7 @@
     "tag": "2026.01.13",
     "version": "113f01aa82d055410f22a9d03b3468fa68600589",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1103,7 +1173,7 @@
     "tag": "2026.01.13",
     "version": "113f01aa82d055410f22a9d03b3468fa68600589",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1115,7 +1185,7 @@
     "tag": "2026.01.13",
     "version": "113f01aa82d055410f22a9d03b3468fa68600589",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1127,7 +1197,7 @@
     "tag": "2026.01.13",
     "version": "113f01aa82d055410f22a9d03b3468fa68600589",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1139,7 +1209,7 @@
     "tag": "2026.01.08",
     "version": "21.1.8",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1151,7 +1221,7 @@
     "tag": "2026.01.08",
     "version": "21.1.8",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1163,7 +1233,7 @@
     "tag": "2026.01.08",
     "version": "21.1.8",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1175,7 +1245,7 @@
     "tag": "2026.01.08",
     "version": "21.1.8",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1187,7 +1257,7 @@
     "tag": "2026.01.08",
     "version": "21.1.8",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1199,7 +1269,7 @@
     "tag": "2025.12.23",
     "version": "f8cb7987c64dcffb72414a40560055cb717dbf74",
     "zstd_asset_name": "zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1211,7 +1281,7 @@
     "tag": "2025.12.23",
     "version": "f8cb7987c64dcffb72414a40560055cb717dbf74",
     "zstd_asset_name": "zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-unknown-linux-gnu.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1223,7 +1293,7 @@
     "tag": "2025.12.23",
     "version": "f8cb7987c64dcffb72414a40560055cb717dbf74",
     "zstd_asset_name": "zstd-1.6.0_arm64-apple-darwin.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_arm64-apple-darwin.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_arm64-apple-darwin.tar.gz"
   },
   {
     "architecture": "aarch64",
@@ -1235,7 +1305,7 @@
     "tag": "2025.12.23",
     "version": "f8cb7987c64dcffb72414a40560055cb717dbf74",
     "zstd_asset_name": "zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_aarch64-pc-windows-msvc.tar.gz"
   },
   {
     "architecture": "x86",
@@ -1247,6 +1317,6 @@
     "tag": "2025.12.23",
     "version": "f8cb7987c64dcffb72414a40560055cb717dbf74",
     "zstd_asset_name": "zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz",
-    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.07/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
+    "zstd_download_url": "https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/download/2026.12.21/zstd-1.6.0_x86_64-pc-windows-msvc.tar.gz"
   }
 ]
