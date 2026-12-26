@@ -37,7 +37,7 @@ jobs:
           permission-contents: write # Needed to push the update branch
           permission-pull-requests: write # Needed to open the update pull request
       - name: Create pull request
-        uses: munich-quantum-toolkit/workflows/.github/actions/create-pull-request@2e4d97630cc3499f7532fba756e8f13b6d2dae6d # v3.1.0
+        uses: munich-quantum-toolkit/workflows/.github/actions/create-pull-request@13350d1839a72acdcc87c1b12a9239faf5899b5d # v3.1.2
         with:
           token: ${{ steps.create-token.outputs.token }}
           commit-message: 👷 Update known versions
