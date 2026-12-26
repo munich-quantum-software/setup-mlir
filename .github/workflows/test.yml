@@ -18,7 +18,7 @@ permissions:
 jobs:
   change-detection:
     name: 🔍 Change
-    uses: munich-quantum-toolkit/workflows/.github/workflows/reusable-change-detection.yml@2e4d97630cc3499f7532fba756e8f13b6d2dae6d # v3.1.0
+    uses: munich-quantum-toolkit/workflows/.github/workflows/reusable-change-detection.yml@13350d1839a72acdcc87c1b12a9239faf5899b5d # v3.1.2
     with:
       additional-filters: >-
         {"sdk-tests": ["**", "!{AGENTS.md,CHANGELOG.md,README.md,.pre-commit-config.yaml,.rumdl.toml}"]}
