@@ -15,7 +15,7 @@ releases may include breaking changes.
 ### Added
 
 - ✨ Add LLVM 23.1.8 SDKs for all supported targets and both assertion modes
-  ([#339], [#343]) ([**MQT App**], [**@burgholzer**])
+  ([#339], [#343]) ([**@burgholzer**])
 - 📦 Include LLD and the compiler-rt profile runtime for profile-guided builds
   on Linux ([#343]) ([**@burgholzer**])
 - 🍎 Bundle mold 3.1.0 on macOS as `ld64.mold` ([#343]) ([**@burgholzer**])
@@ -282,7 +282,6 @@ _This is the initial release of the `setup-mlir` project._
 [**@burgholzer**]: https://github.com/burgholzer
 [**@denialhaag**]: https://github.com/denialhaag
 [**@flowerthrower**]: https://github.com/flowerthrower
-[**MQT App**]: https://github.com/apps/mqt-app
 
 <!-- General links -->
 
