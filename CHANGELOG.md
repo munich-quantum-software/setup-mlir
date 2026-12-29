@@ -10,6 +10,25 @@ releases may include breaking changes.
 
 ## [Unreleased]
 
+## [1.6.2] - 2026-12-29
+
+### Added
+
+- ✨ Add LLVM 23.1.8 SDKs for all supported targets and both assertion modes
+  ([#339], [#343]) ([**@burgholzer**])
+- 📦 Include LLD and the compiler-rt profile runtime for profile-guided builds
+  on Linux ([#343]) ([**@burgholzer**])
+- 🍎 Bundle mold 3.1.0 on macOS as `ld64.mold` ([#343]) ([**@burgholzer**])
+
+### Changed
+
+- ⬆️ Update mold to 3.1.0 on Linux ([#343]) ([**@burgholzer**])
+
+### Fixed
+
+- 🐛 Preserve address-significance tables in Linux static libraries so LLD can
+  safely fold identical code ([#343]) ([**@burgholzer**])
+
 ## [1.6.1] - 2026-12-07
 
 ### Added
@@ -193,7 +212,8 @@ _This is the initial release of the `setup-mlir` project._
 
 <!-- Version links -->
 
-[unreleased]: https://github.com/munich-quantum-software/setup-mlir/compare/v1.6.1...HEAD
+[unreleased]: https://github.com/munich-quantum-software/setup-mlir/compare/v1.6.2...HEAD
+[1.6.2]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.6.2
 [1.6.1]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.6.1
 [1.6.0]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.6.0
 [1.5.0]: https://github.com/munich-quantum-software/setup-mlir/releases/tag/v1.5.0
@@ -210,6 +230,8 @@ _This is the initial release of the `setup-mlir` project._
 
 <!-- PR links (sorted by PR number in descending order) -->
 
+[#343]: https://github.com/munich-quantum-software/setup-mlir/pull/343
+[#339]: https://github.com/munich-quantum-software/setup-mlir/pull/339
 [#329]: https://github.com/munich-quantum-software/setup-mlir/pull/329
 [#315]: https://github.com/munich-quantum-software/setup-mlir/pull/315
 [#310]: https://github.com/munich-quantum-software/setup-mlir/pull/310

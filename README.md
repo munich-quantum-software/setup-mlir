@@ -55,16 +55,24 @@ For more information on the available LLVM versions and commit hashes, see
 
 ```yaml
 - name: Set up MLIR
-  uses: munich-quantum-software/setup-mlir@v1.6.1
+  uses: munich-quantum-software/setup-mlir@v1.6.2
   with:
-    llvm-version: 23.1.7
+    llvm-version: 23.1.8
 ```
 
 This extracts a pre-built MLIR installation, adds the binaries to `$PATH`, and
 defines `$LLVM_DIR` and `$MLIR_DIR`.
 
-The Linux LLVM 23.1.7 SDK includes the `mold` linker in `bin/` and the LLVMgold
-plugin in `lib/LLVMgold.so` for linking compatible Clang ThinLTO objects.
+Both assertion modes of the
+[LLVM 23.1.8 SDK](https://github.com/munich-quantum-software/portable-mlir-toolchain/releases/tag/2026.12.29)
+include mold 3.1.0 on Linux (`ld.mold`) and macOS (`ld64.mold`). On Linux,
+`lib/LLVMgold.so` lets mold link compatible Clang ThinLTO objects.
+
+For profile-guided builds on Linux, the SDK also provides `ld.lld`,
+`llvm-profdata` and the compiler-rt profile runtime in `lib/linux/`. With Clang
+23, use `-B"$(llvm-config --bindir)" -fuse-ld=lld` to select the SDK's linker.
+Add `-resource-dir="$(llvm-config --prefix)"` when linking the instrumented
+program so Clang finds the matching profile runtime.
 
 ## Installation Scripts
 
@@ -80,7 +88,7 @@ archive at the desired commit and run its installer.
 On Linux and macOS, use the following Bash command:
 
 ```bash
-curl -LsSf https://github.com/munich-quantum-software/setup-mlir/releases/latest/download/setup-mlir.sh | bash -s -- -v 23.1.7 -p /path/to/installation
+curl -LsSf https://github.com/munich-quantum-software/setup-mlir/releases/latest/download/setup-mlir.sh | bash -s -- -v 23.1.8 -p /path/to/installation
 ```
 
 On Windows, use PowerShell 7.4 or newer, which supports the
@@ -88,7 +96,7 @@ On Windows, use PowerShell 7.4 or newer, which supports the
 used for extraction. `tar` is included with Windows 10 and Windows 11.
 
 ```powershell
-pwsh -ExecutionPolicy ByPass -c "& ([scriptblock]::Create((irm https://github.com/munich-quantum-software/setup-mlir/releases/latest/download/setup-mlir.ps1))) -llvm_version 23.1.7 -install_prefix /path/to/installation"
+pwsh -ExecutionPolicy ByPass -c "& ([scriptblock]::Create((irm https://github.com/munich-quantum-software/setup-mlir/releases/latest/download/setup-mlir.ps1))) -llvm_version 23.1.8 -install_prefix /path/to/installation"
 ```
 
 ## Assertion-free release SDKs
@@ -96,9 +104,9 @@ pwsh -ExecutionPolicy ByPass -c "& ([scriptblock]::Create((irm https://github.co
 Set `assertions: false` to select the native assertion-free SDK:
 
 ```yaml
-- uses: munich-quantum-software/setup-mlir@v1.6.1
+- uses: munich-quantum-software/setup-mlir@v1.6.2
   with:
-    llvm-version: 23.1.7
+    llvm-version: 23.1.8
     assertions: false
 ```
 
